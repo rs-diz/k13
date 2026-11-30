@@ -22,9 +22,11 @@ form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 12px;al
 main>section{padding-block:120px}
 main>.hero{padding-top:clamp(56px,10vw,140px)}
 .product>.wrap>div,.product>.wrap>.product-copy{padding-top:0;border-top:0}
-.hero-image{display:grid;align-items:center;min-height:clamp(300px,35vw,500px);background:#101619}
-.hero-image img{position:static;width:100%;height:auto;object-fit:contain}
-.hero-image figcaption{position:static;align-self:end;padding:10px 16px;background:#101619}
+.hero-grid{align-items:end}
+.hero-grid .intro{padding-bottom:0}
+.hero-image{display:block;min-height:0;aspect-ratio:auto;border-bottom:0;overflow:visible;background:transparent}
+.hero-image img{display:block;position:static;width:100%;height:auto}
+.hero-image figcaption{position:static;align-items:center;flex-wrap:wrap;min-height:50px;padding:8px 0;background:none;box-shadow:0 4px 0 var(--orange)}
 .portrait{margin-inline:auto;width:min(100%,490px)}
 .portrait img{height:auto;aspect-ratio:auto;object-fit:contain}
 .cards article{display:flex;flex-direction:column}
